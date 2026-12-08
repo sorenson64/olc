@@ -16,3 +16,13 @@ DATA FILE:
 In each of the bigdawg and phi folders are the various data files we generated for our computation up to 7x10^13.  
 To understand what the numbers in each file mean, we suggest you look at the pairmain.cpp files to see what variables 
 are periodically written to the log file for each processor.
+
+PAPER LINK:
+
+DOI link (open access):
+https://doi.org/10.1007/s40993-024-00589-4
+
+MR link:
+https://mathscinet.ams.org/mathscinet/search/publdoc.html?pg1=MR&s1=4836743
+
+See also the follow-up [cubes repository](https://github.com/sorenson64/cubes).
